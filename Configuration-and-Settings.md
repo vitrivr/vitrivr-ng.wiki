@@ -48,25 +48,25 @@ The following settings can be used to configure access to file resources like th
 * **Example:** `{ IMAGE : "jpg", AUDIO : "jpg", VIDEO : "png", MODEL3D : "png" }`
 
 ## Active query modes
-The following settings can be used to toggle query modes. This can be useful, if you want to restrict the functionality of Vitrivr NG to - for example - a few specific type of queries.
+The following settings can be used to toggle query modes. This can be useful, if you want to restrict the functionality of Vitrivr NG to - for example - a few specific type of queries. Generally, *true* means that the respective feature is switched on whereas *false* means that it was switched off.
 
-**queryContainerTypes.image:** Query-by-Example and Query-by-Sketch for images and video.
+**queryContainerTypes.image:** Toggles Query-by-Example and Query-by-Sketch for images and video.
 * **Type:** boolean
 * **Default:** true
 
-**queryContainerTypes.audio:** Query-by-Example for audio and video.
+**queryContainerTypes.audio:** Toggles Query-by-Example for audio and video.
 * **Type:** boolean
 * **Default:** true
 
-**queryContainerTypes.model3d:** Query-by-Example and Query-by-Sketch for 3D models,
+**queryContainerTypes.model3d:** Toggles Query-by-Example and Query-by-Sketch for 3D models,
 * **Type:** boolean
 * **Default:** true
 
-**queryContainerTypes.motion:** Query-by-Sketch for motion in videos.
+**queryContainerTypes.motion:** Toggles Query-by-Sketch for motion in videos.
 * **Type:** boolean
 * **Default:** true
 
-**queryContainerTypes.motion:** Textual queries.
+**queryContainerTypes.motion:** Toggles textual queries.
 * **Type:** boolean
 * **Default:** true
 
