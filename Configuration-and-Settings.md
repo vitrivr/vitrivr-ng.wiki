@@ -5,20 +5,20 @@ The individual settings are described in the following sections.
 ## Cineast API
 The following settings can be used to configure communication with the Cineast API, which is required for Vitrivr NG in order to work.
 
-**api.host:** IP address or resolvable hostname under which the Cineast WebSocket API is available.
+**api.host:** IP address or resolvable hostname under which the WebSocket API is available.
 * **Type:** string
 * **Default:** '127.0.0.1'
 
-**api.port:** Port at which the Cineast WebSocket API is listening.
+**api.port:** Port at which the WebSocket API is listening.
 * **Type:** number
 * **Default:** 4567
 
-**api.protocol_ws:** Protocol that should be used for communication with Cineast WebSocket API.
+**api.protocol_ws:** Protocol that should be used for communication with WebSocket API.
 * **Type:** string
 * **Default:** 'ws'
 * **Values:** 'ws', 'wss'
 
-**api.protocol_http:** Protocol that should be used fo communication with the Cineast HTTP API (RESTful).
+**api.protocol_http:** Protocol that should be used fo communication with the RESTful API.
 * **Type**: string
 * **Default:** 'http'
 * **Values:** 'http', 'https'
