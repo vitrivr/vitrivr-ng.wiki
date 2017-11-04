@@ -24,8 +24,7 @@ Vitrivr NG requires a working [Cineast](https://github.com/vitrivr/cineast) back
 For serving the original media files and derived thumbnails you'll also need a web server like Apache or Nginx. The web server should **Cross Origin Resource Sharing**.
 
 ### Configuration
-
-The configuration file for Vitrivr NG can be found under `src/config.json`. The following settings are the most important ones.
+Vitrivr NG can be configured using a JSON configuration file, which can be found under `src/config.json`. The following settings are the most important ones in order to get started. A complete list of possible settings can be found on the configuration page.
 
     "api": {
         "host" : "127.0.0.1",
