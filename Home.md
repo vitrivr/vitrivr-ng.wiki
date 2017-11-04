@@ -1,1 +1,47 @@
-Welcome to the vitrivr-ng wiki!
+Welcome to the Vitrivr NG, the user interface component in the vitrivr stack - a software stack aimed at big multimedia retrieval. The NG stands for 'Angular' or 'Next generation'.
+
+Vitrivr NG is a web-based user interface developed to be used with the latest version if Cineast. It allows the user to browse in and retrieve from mixed multimedia collections.
+
+## Getting started
+
+For development, you require [NodeJS](https://nodejs.org/en/) and the [NPM](https://www.npmjs.com/) package manager to be installed on your machine. The Vitrivr NG project was created with Angular CLI so you need to install that as well. Once _npm_ is available, you can install [Angular CLI](https://cli.angular.io/) globally using the following command:
+
+    npm install -g @angular/cli
+
+To prepare Vitrivr NG, pull it from GitHub and install the dependencies using the package manager.
+
+    git pull https://github.com/vitrivr/vitrivr-ng.git
+    npm install
+
+That's it. Now you should be ready to start development and/or run Vitrivr NG! You can do the latter using
+
+    ng serve
+
+### Pre-requisites
+
+Vitrivr NG requires a working [Cineast](https://github.com/vitrivr/cineast) backend, usually in conjunction with the [ADAMpro](https://github.com/vitrivr/ADAMpro) database. Please refer to the Cineast documentation for how to setup Cineast and how to run extraction on multimedia collections.
+
+For hosting media files and thumbnails you'll also need a web server like Apache or Nginx. 
+
+### Configuration
+
+The configuration file for Vitrivr NG can be found under `src/config.json`. The following settings are the most important ones.
+
+    "api": {
+        "host" : "127.0.0.1",
+        "port" : 4567,
+        "protocol_http": "http",
+        "protocol_ws": "ws",
+        "ping_interval": 10000
+    },
+    "resources": {
+        "host_thumbnails" : "http://127.0.0.1/vitrivr/thumbnails/",
+        "host_object": "http://127.0.0.1/vitrivr/objects/"
+    }
+
+The `api.host` and `api.port` entries can be used to specify the Cineast endpoint. Optionally, you can adjust the protocols for HTTP or WebSocket communication (http://, https://, ws:// or wss://). The `resources.host_thumbnails` and `resources.host_object` entries must point to a base path that contains the original media files and the derived thumbnails. All file references in Vitrivr NG will be resolved against those base paths.
+
+**Important:** Under the respective base path, Vitrivr NG expects a folder per media type (video, audio, image, model3d). In the case of an original media file, the path stored in the database will be resolved against that media type folder. For thumbnails, the media type folder is followed by another folder containing the media object's ID which then contains one or multiple thumbnails. Here are two examples:
+
+    Object: http://10.34.58.44/vitrivr/objects/video/An Instagram short film/An_Instagram_short_film.mp4
+    Thumbnail: http://10.34.58.44/vitrivr/thumbnails/video/v_0000312/v_0000312_001.jpg
