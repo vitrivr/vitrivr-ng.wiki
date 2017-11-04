@@ -42,5 +42,5 @@ The `api.host` and `api.port` entries can be used to specify the Cineast endpoin
 
 **Important:** Under the respective base path, Vitrivr NG expects a folder per media type (video, audio, image, model3d). In the case of an original media file, the path stored in the database will be resolved against that media type folder. For thumbnails, the media type folder is followed by another folder containing the media object's ID which then contains one or multiple thumbnails. Here are two examples:
 
-    Object: http://10.34.58.44/vitrivr/objects/video/An Instagram short film/An_Instagram_short_film.mp4
+    Object: http://10.34.58.44/vitrivr/objects/video/example/example_vid.mp4
     Thumbnail: http://10.34.58.44/vitrivr/thumbnails/video/v_0000312/v_0000312_001.jpg
