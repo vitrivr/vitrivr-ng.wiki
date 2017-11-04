@@ -13,7 +13,7 @@ To prepare Vitrivr NG, pull it from GitHub and install the dependencies using th
     git pull https://github.com/vitrivr/vitrivr-ng.git
     npm install
 
-That's it. Now you should be ready to start development and/or run Vitrivr NG! You can do the latter using
+That's it. Now you should be ready to start development and/or run Vitrivr NG! You can do the latter using the following command, whic makes Vitrivr NG available under *http://localhost:4200*
 
     ng serve
 
