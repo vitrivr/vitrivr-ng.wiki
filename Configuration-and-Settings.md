@@ -30,11 +30,13 @@ The following settings can be used to configure communication with the Cineast A
 ## Resource endpoints
 The following settings can be used to configure access to file resources like the original media files or dervied thumbnails. Even though these are not required for Vitrivr NG to work, it is highly recommended in order to provide a good user experience!
 
-**resources.host_object:** URL relative to which thumbnail paths will be resolved.
+**Important:** Vitrivr NG expects a folder per media type (video, audio, image, model3d) under the respective base path. In the case of a media objects, the path stored in the database will be resolved against that media type folder. For thumbnails, the media type folder is followed by another folder named after the media object's ID. That folder then contains one or multiple thumbnails.
+
+**resources.host_object:** URL /base path relative to which media object paths will be resolved.
 * **Type:** string
 * **Default:** 'http://localhost/vitrivr/objects'
 
-**resources.host_thumbnails:** URL relative to which media object paths will be resolved.
+**resources.host_thumbnails:** URL / base path relative to which thumbnail paths will be resolved.
 * **Type:** string
 * **Default:** 'http://localhost/vitrivr/thumbnails'
 
