@@ -40,7 +40,7 @@ Vitrivr NG can be configured using a JSON configuration file, which can be found
 
 The `api.host` and `api.port` entries can be used to specify the Cineast endpoint. Optionally, you can adjust the protocols for HTTP or WebSocket communication (http://, https://, ws:// or wss://). The `resources.host_thumbnails` and `resources.host_object` entries must point to a base path that contains the original media files and the derived thumbnails. All file references in Vitrivr NG will be resolved against those base paths.
 
-**Important:** Under the respective base path, Vitrivr NG expects a folder per media type (video, audio, image, model3d). In the case of an original media file, the path stored in the database will be resolved against that media type folder. For thumbnails, the media type folder is followed by another folder containing the media object's ID which then contains one or multiple thumbnails. Here are two examples:
+**Important:** Under the respective base path, Vitrivr NG expects a folder per media type ('video', 'audio', 'image', 'model3d'). In the case of an original media file, the path which is stored in the database and thus known to Cineast will be resolved against that media type folder. For thumbnails, the media type folder is followed by another folder containing the media object's ID which then contains one or multiple thumbnails. Here are two examples:
 
     Object: http://10.34.58.44/vitrivr/objects/video/example/example_vid.mp4
     Thumbnail: http://10.34.58.44/vitrivr/thumbnails/video/v_0000312/v_0000312_001.jpg
