@@ -19,7 +19,7 @@ Now you are ready to start development and run Vitrivr NG! You can do the latter
 
 ### Pre-requisites
 
-Vitrivr NG requires a working [Cineast](https://github.com/vitrivr/cineast) backend, usually in conjunction with the [ADAMpro](https://github.com/vitrivr/ADAMpro) database. Please refer to the Cineast documentation for how to setup Cineast and how to run extraction on multimedia collections.
+Vitrivr NG requires a working [Cineast](https://github.com/vitrivr/cineast) backend, usually in conjunction with the [ADAMpro](https://github.com/vitrivr/ADAMpro) or [Cottontail](https://github.com/ppanopticon/cottontaildb) database. Please refer to the Cineast documentation for how to setup Cineast and how to run extraction on multimedia collections.
 
 For serving the original media files and derived thumbnails you'll also need a web server like Apache or Nginx. The web server should **Cross Origin Resource Sharing**.
 
