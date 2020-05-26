@@ -17,6 +17,12 @@ npm install
 
 That's it. Now you should be ready to run Vitrivr NG!
 
+## Running Locally
+You can simply start a server on your command line using `ng serve` 
+
+## Deploying
+We provide a deploy-script. For instance, to deploy to your local apache instance, use `./deploy.sh /var/www/html`. 
+
 ## Configure
 The configuration of Vitrivr NG can be made through the **src/config.json** file.
 Most importantly, you have to adjust the `api.host` and `api.port` settings so that they point to a running instance of [Cineast](https://github.com/vitrivr/cineast). 
