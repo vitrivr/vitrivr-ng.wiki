@@ -27,7 +27,15 @@ That's it. Now you should be ready to run Vitrivr NG!
 You can simply start a server on your command line using `ng serve` 
 
 ## Deploying
-We provide a deploy-script. For instance, to deploy to your local apache instance, use `./deploy.sh /var/www/html`. 
+You can use `ng build` since this is an angular project. Copy the folder to wherever you want to serve the files from.
+Alternatively, We provide a deploy-script. For instance, to deploy to your local apache instance, use `./deploy.sh /var/www/html`. 
+
+### Deploying with an apache instance on ubuntu
+One of the most common setup-scenarios is performing a clean setup on an ubuntu machine. Therefore, we provide full setup instructions here. 
+* First, install apache2: `sudo apt install -y apache2`
+* Modify permissions so you don't have to deploy with sudo: `sudo chmod 777 /var/www/html/`
+* Run the deploy-script `./deploy.sh /var/www/html/`
+* Remember to create symlinks to thumbnails / objects.
 
 ## Configure
 The configuration of Vitrivr NG can be made through the **src/config.json** file.
