@@ -41,3 +41,5 @@ One of the most common setup-scenarios is performing a clean setup on an ubuntu 
 The configuration of Vitrivr NG can be made through the **src/config.json** file.
 Most importantly, you have to adjust the `api.host` and `api.port` settings so that they point to a running instance of [Cineast](https://github.com/vitrivr/cineast). 
 Furthermore, you have to adjust the URLs under `resources.host_thumbnails` and `resources.host_object`. All references to thumbnails and media files will be resolved relative to those locations.
+
+A detailed description of the configuration file and its fields can be found on the [Configuration](https://github.com/vitrivr/vitrivr-ng/wiki/Configuration) page.
