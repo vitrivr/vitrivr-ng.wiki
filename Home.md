@@ -34,6 +34,7 @@ Alternatively, We provide a deploy-script. For instance, to deploy to your local
 One of the most common setup-scenarios is performing a clean setup on an ubuntu machine. Therefore, we provide full setup instructions here. 
 * First, install apache2: `sudo apt install -y apache2`
 * Modify permissions so you don't have to deploy with sudo: `sudo chmod 777 /var/www/html/`
+* Remove the index.html file put there by default (otherwise non-sudo execution of the deploy-script gets stuck): `sudo rm /var/www/html/index.html`
 * Run the deploy-script `./deploy.sh /var/www/html/`
 * Remember to create symlinks to thumbnails / objects.
 
