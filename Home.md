@@ -9,7 +9,7 @@ First, simply clone the repository
 git clone https://github.com/vitrivr/vitrivr-ng.git
 ```
 
-For development, you will require [NodeJS](https://nodejs.org) and the [npm](https://www.npmjs.com/) package manager. The Vitrivr NG project was created with [Angular CLI](https://cli.angular.io) so you need to install that as well. 
+For development, you will require [NodeJS](https://nodejs.org) and the [npm](https://www.npmjs.com/) package manager. 
 Once *npm* is available on your machine, you can install *Angular CLI* globally using the following command in your console:
 
 ```bash
