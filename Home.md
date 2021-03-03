@@ -30,6 +30,8 @@ You can simply start a server on your command line using `ng serve`
 You can use `ng build` since this is an angular project. Copy the folder to wherever you want to serve the files from.
 Alternatively, We provide a deploy-script. For instance, to deploy to your local apache instance, use `./deploy.sh /var/www/html`. 
 
+Remember to [Configure your Webserver to fallback to index.html](https://angular.io/guide/deployment#routed-apps-must-fallback-to-indexhtml) which is a must for Angular Apps.
+
 ### Deploying with an apache instance on ubuntu
 One of the most common setup-scenarios is performing a clean setup on an ubuntu machine. Therefore, we provide full setup instructions here. 
 * First, install apache2: `sudo apt install -y apache2`
@@ -37,6 +39,9 @@ One of the most common setup-scenarios is performing a clean setup on an ubuntu 
 * Remove the index.html file put there by default (otherwise non-sudo execution of the deploy-script gets stuck): `sudo rm /var/www/html/index.html`
 * Run the deploy-script `./deploy.sh /var/www/html/`
 * Remember to create symlinks to thumbnails / objects.
+* Use `sudo a2enmod rewrite` to enable rewrites
+* Create a `.htaccess` File in the directory you're serving vitrivr from (e.g. `/var/www/html`) and fill it with [The lines from the Angular Doc](https://angular.io/guide/deployment#fallback-configuration-examples)
+* Restart the apache service with `sudo service apache2 restart`
 
 ## Configure
 The configuration of Vitrivr NG can be made through the **src/config.json** file.
