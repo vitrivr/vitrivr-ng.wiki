@@ -16,7 +16,7 @@ Once *npm* is available on your machine, you can install *Angular CLI* globally 
 sudo npm install -g @angular/cli
 ```
 
-Then, install the dependencies (you might need to `apt install build-essential` first) using
+Then, install the dependencies **in the vitrivr-ng folder** (you might need to `apt install build-essential` first) using
 ```bash
 npm install
 ```
