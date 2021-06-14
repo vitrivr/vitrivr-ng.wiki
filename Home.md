@@ -41,6 +41,12 @@ One of the most common setup-scenarios is performing a clean setup on an ubuntu 
 * Remember to create symlinks to thumbnails / objects.
 * Use `sudo a2enmod rewrite` to enable rewrites
 * Create a `.htaccess` File in the directory you're serving vitrivr from (e.g. `/var/www/html`) and fill it with [The lines from the Angular Doc](https://angular.io/guide/deployment#fallback-configuration-examples)
+* Add the following lines to your `/etc/apache2/apache2.conf`:
+```
+<Directory "/var/www/html">
+   AllowOverride All
+</Directory>
+```
 * Restart the apache service with `sudo service apache2 restart`
 
 ## Configure
