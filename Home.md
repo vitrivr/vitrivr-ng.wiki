@@ -24,13 +24,20 @@ npm install
 That's it. Now you should be ready to run Vitrivr NG!
 
 ## Running Locally
-You can simply start a server on your command line using `ng serve` 
+You can simply start a development server on your command line using `ng serve` 
 
 ## Deploying
-You can use `ng build` since this is an angular project. Copy the folder to wherever you want to serve the files from.
+You can use `ng build` since this is an angular project. Copy the `dist` folder to wherever you want to serve the files from.
 Alternatively, We provide a deploy-script. For instance, to deploy to your local apache instance, use `./deploy.sh /var/www/html`. 
 
 Remember to [Configure your Webserver to fallback to index.html](https://angular.io/guide/deployment#routed-apps-must-fallback-to-indexhtml) which is a must for Angular Apps.
+
+### Building without node.js or npm installation
+Using the included gradle wrapper, Vitrivr NG can be built without having a system wide node.js or npm installation.
+Building is as easy as
+```bash
+./gradlew buildAngularApp
+```
 
 ### Deploying with an apache instance on ubuntu
 One of the most common setup-scenarios is performing a clean setup on an ubuntu machine. Therefore, we provide full setup instructions here. 
