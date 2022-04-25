@@ -19,6 +19,41 @@ In the following itemized list, every indented item is a field of the closest un
 
 `TODO`: More configuration fields will be described here in the future. Until then, the available options can be found in the [configuration model](https://github.com/vitrivr/vitrivr-ng/blob/master/src/app/shared/model/config/config.model.ts).
 
+## Boolean Fields
+
+Below, you can find some example for boolean query fields.
+```
+      {
+        "display": "Example Range",
+        "input": "RANGE",
+        "table": "table",
+        "col": "col",
+        "range": [0, 23]
+      },
+      {
+        "display": "Example Provided Options",
+        "input": "OPTIONS",
+        "table": "table",
+        "col": "col",
+        "options": [
+          "MONDAY",
+          "TUESDAY",
+          "WEDNESDAY",
+          "THURSDAY",
+          "FRIDAY",
+          "SATURDAY",
+          "SUNDAY"
+        ]
+      },
+      {
+        "display": "Example Dynamic Integer Options",
+        "input": "DYNAMICOPTIONS",
+        "table": "tablename",
+        "col": "intcolname",
+        "type": "number"
+      },
+```
+
 ## Resource Name Tokens
 
 Resource name tokens are used to specify the location of data resources in paths and URLs. The following resource name tokens exist (as defined in the [resolver](https://github.com/vitrivr/vitrivr-ng/blob/master/src/app/core/basics/resolver.service.ts):
