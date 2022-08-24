@@ -40,4 +40,11 @@ We assume your vitrivr-ng is deployed at `/var/www/html`.
 
 - Remove the two lines which include default-configs at the end
 
+## Leaflet Issues
+In some deployments, leaflet does not request markers for the map at the correct location. In these cases, you can simply rewrite the urls in nginx:
+
+```
+rewrite ^(.*)"\)marker-icon.png $1 last;
+rewrite ^(.*)"\)marker-shadow.png /marker-shadow.png last;
+```
 
